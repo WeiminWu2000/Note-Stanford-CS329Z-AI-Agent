@@ -1,4 +1,4 @@
-# Note 2 · How agents use context, choose actions, and manage latency
+# Lecture Note 2 · How agents use context, choose actions, and manage latency
 
 *Stanford CS329Z  ·  Lecture 2  |  LLMs for Agent Builders: Context Engineering*
 
