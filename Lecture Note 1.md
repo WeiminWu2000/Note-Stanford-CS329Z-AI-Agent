@@ -1,4 +1,4 @@
-# Note 1 · Who decides the next step?
+# Lecture Note 1 · Who decides the next step?
 
 Stanford CS329Z · Lecture 1 · What Are AI Agents?
 
@@ -116,4 +116,4 @@ Report the fraction of runs that pass both the quality and authorization checks.
 
 **Source note.** These independent notes follow the official slide deck. The ticket scenario, probability calculation, and proposed experiment are illustrations, not reported course results.
 
-[Course index](README.md) · [Next → Note 2](Note-2.md)
+[Course index](README.md) · [Next → Lecture Note 2](Lecture%20Note%202.md)
