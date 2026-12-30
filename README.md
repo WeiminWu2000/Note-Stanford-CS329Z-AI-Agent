@@ -10,6 +10,9 @@ Trace the decision through planning, memory, tools, and permissions. Compare ReA
 **[Lecture Note 2 · How agents use context, choose actions, and manage latency](Lecture%20Note%202.md)**  
 Follow an instruction from attention through decoding to a tool call. Diagnose slow responses, compare inference budgets, and test what survives context compaction.
 
+**[Lecture Note 3 · What should a RAG system retrieve?](Lecture%20Note%203.md)**  
+Compare chunking, hybrid retrieval, reranking, and agentic search. In **Weimin’s Notes**, I use a JEPA example to explore whether an agent should embed past questions, answers, or both.
+
 ## Reading paths
 
 | If you are trying to… | Start here |
@@ -19,5 +22,7 @@ Follow an instruction from attention through decoding to a tool call. Diagnose s
 | Test reliability and permissions | Lecture Note 1 · §§7–8 |
 | Reduce inference latency | Lecture Note 2 · §5 |
 | Improve tool calls in long conversations | Lecture Note 2 · §§7–8 |
+| Design a retrieval pipeline | Lecture Note 3 · §§1–6 |
+| Build a memory of past solutions | Lecture Note 3 · §§7–10 |
 
 Each note links to the lecture, slide sections, and papers. The exercises are my own study examples. These notes are independent of Stanford and the course staff.
