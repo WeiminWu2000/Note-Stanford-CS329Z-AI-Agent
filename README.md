@@ -13,6 +13,9 @@ Follow an instruction from attention through decoding to a tool call. Diagnose s
 **[Lecture Note 3 · What should a RAG system retrieve?](Lecture%20Note%203.md)**  
 Compare chunking, hybrid retrieval, reranking, and agentic search. In **Weimin’s Notes**, I use a JEPA example to explore whether an agent should embed past questions, answers, or both.
 
+**[Lecture Note 9 · What should an agent change after a failure?](Lecture%20Note%209.md)**  
+Follow one research question through MIPRO, GEPA, GRPO, and the Darwin Gödel Machine. In **Weimin’s Notes**, I ask how an AI scientist could learn which three of twelve experiments to run.
+
 ## Reading paths
 
 | If you are trying to… | Start here |
@@ -24,5 +27,7 @@ Compare chunking, hybrid retrieval, reranking, and agentic search. In **Weimin�
 | Improve tool calls in long conversations | Lecture Note 2 · §§7–8 |
 | Design a retrieval pipeline | Lecture Note 3 · §§1–6 |
 | Build a memory of past solutions | Lecture Note 3 · §§7–10 |
+| Decide whether to change prompts, weights, or code | Lecture Note 9 · §§1–7 |
+| Test whether a scientist agent learns from past experiments | Lecture Note 9 · §§8–10 |
 
 Each note links to the lecture, slide sections, and papers. The exercises are my own study examples. These notes are independent of Stanford and the course staff.
